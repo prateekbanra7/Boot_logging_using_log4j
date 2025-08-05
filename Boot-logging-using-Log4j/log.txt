@@ -1,0 +1,8 @@
+in.abc.BootLoggingUsingLog4jApplication 1498 main INFO Starting BootLoggingUsingLog4jApplication using Java 1.8.0_202 on HP-PC with PID 6044 (E:\stsworkspace\Boot-logging-using-Log4j\target\classes started by HP in E:\stsworkspace\Boot-logging-using-Log4j) 2025-08-05 09:11:43,255 
+in.abc.BootLoggingUsingLog4jApplication 1505 main INFO No active profile set, falling back to 1 default profile: "default" 2025-08-05 09:11:43,262 
+in.abc.BootLoggingUsingLog4jApplication 3053 main INFO Started BootLoggingUsingLog4jApplication in 2.64 seconds (JVM running for 5.12) 2025-08-05 09:11:44,810 
+in.abc.beans.Student 3062 main DEBUG control entering inside Student :: preparation(,) 2025-08-05 09:11:44,819 
+in.abc.beans.UICourseMaterial 3063 main DEBUG control entering inside UICourseMaterial :: courseContent 2025-08-05 09:11:44,820 
+in.abc.beans.Student 3064 main INFO Course content is choosen :: 1.HTML 2.CSS 3.JavaScript 2025-08-05 09:11:44,821 
+in.abc.beans.Student 3065 main INFO Course price is ready :: 500.0 2025-08-05 09:11:44,822 
+in.abc.beans.Student 3066 main DEBUG control exiting from Student :: prepartion(,) 2025-08-05 09:11:44,823 
